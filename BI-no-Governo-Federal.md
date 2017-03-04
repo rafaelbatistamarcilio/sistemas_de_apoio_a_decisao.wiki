@@ -12,7 +12,8 @@ Foram cruzados dados disponibilizados pela Senarc, pelo Tribunal Superior Eleito
 Identificação de possíveis fraudes como por exemplo múltiplos CPFs vinculados ao mesmo número de inscrição, saques de pessoas falecidas, beneficiários que possuem empresas.
 
 # - Opinião sobre o artigo:
-O BI pode ser uma excelente arma contra a corrupção. No cenário político atual do país necessitamos de mais ferramentas desse tipo para fiscalizar irregularidades tanto em empresas públicas quanto privadas.
+
+Não há dúvidas que a transparência no governo é fundamental para que a população seja capaz de supervisionar como seus impostos estão sendo utilizados. Ferramentas de BI usadas como foi citado no artigo são uma grande ajuda para combater a corrupção que existe no pais. 
 
 # - Origem do artigo:
  http://exame.abril.com.br/brasil/mp-da-30-dias-para-governo-explicar-fraude-de-r-2-5-bilhoes-no-bolsa-familia
